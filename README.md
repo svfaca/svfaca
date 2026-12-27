@@ -1,7 +1,16 @@
 <!-- COAUTHORS:START -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/coauthors/coauthors-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/coauthors/coauthors-light.svg">
-  <img alt="Co-authors & Collaborators" src="assets/coauthors/coauthors-dark.svg" width="100%">
-</picture>
+### Co-authors & Collaborators
+
+<a href="https://github.com/grokbot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/coauthors/tiles/grokbot-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/coauthors/tiles/grokbot-light.svg"><img alt="@grokbot" src="assets/coauthors/tiles/grokbot-dark.svg" width="270" height="64"></picture></a>
+<a href="https://github.com/claude"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/coauthors/tiles/claude-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/coauthors/tiles/claude-light.svg"><img alt="@claude" src="assets/coauthors/tiles/claude-dark.svg" width="270" height="64"></picture></a>
+<a href="https://github.com/codex"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/coauthors/tiles/codex-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/coauthors/tiles/codex-light.svg"><img alt="@codex" src="assets/coauthors/tiles/codex-dark.svg" width="270" height="64"></picture></a>
+<a href="https://github.com/copilot-swe-agent"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/coauthors/tiles/copilot-swe-agent-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/coauthors/tiles/copilot-swe-agent-light.svg"><img alt="@copilot-swe-agent" src="assets/coauthors/tiles/copilot-swe-agent-dark.svg" width="270" height="64"></picture></a>
+<a href="https://github.com/jvdellolio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/coauthors/tiles/jvdellolio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/coauthors/tiles/jvdellolio-light.svg"><img alt="@jvdellolio" src="assets/coauthors/tiles/jvdellolio-dark.svg" width="270" height="64"></picture></a>
+<a href="https://github.com/MiriamSsntos"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/coauthors/tiles/miriamssntos-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/coauthors/tiles/miriamssntos-light.svg"><img alt="@MiriamSsntos" src="assets/coauthors/tiles/miriamssntos-dark.svg" width="270" height="64"></picture></a>
+<a href="https://github.com/patrickmqs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/coauthors/tiles/patrickmqs-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/coauthors/tiles/patrickmqs-light.svg"><img alt="@patrickmqs" src="assets/coauthors/tiles/patrickmqs-dark.svg" width="270" height="64"></picture></a>
+<a href="https://github.com/andrelncampos"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/coauthors/tiles/andrelncampos-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/coauthors/tiles/andrelncampos-light.svg"><img alt="@andrelncampos" src="assets/coauthors/tiles/andrelncampos-dark.svg" width="270" height="64"></picture></a>
+<a href="https://github.com/Israelsoaresdasilva"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/coauthors/tiles/israelsoaresdasilva-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/coauthors/tiles/israelsoaresdasilva-light.svg"><img alt="@Israelsoaresdasilva" src="assets/coauthors/tiles/israelsoaresdasilva-dark.svg" width="270" height="64"></picture></a>
+<a href="https://github.com/MatheusPrudente04"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/coauthors/tiles/matheusprudente04-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/coauthors/tiles/matheusprudente04-light.svg"><img alt="@MatheusPrudente04" src="assets/coauthors/tiles/matheusprudente04-dark.svg" width="270" height="64"></picture></a>
+
+<sub>357 unique commits · 12 repos scanned · Updated 2026-12-26</sub>
 <!-- COAUTHORS:END -->

@@ -14,3 +14,5 @@
 
 <sub>444 unique commits · 21 repos scanned · Updated 2026-12-26</sub>
 <!-- COAUTHORS:END -->
+
+![Profile views](https://komarev.com/ghpvc/?username=svfaca)
